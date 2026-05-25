@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:mysql://mysql:3306/blog?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf-8
+  redis:
+    host: redis
+  rabbitmq:
+    host: rabbitmq
+    username: guest
+    password: guest
